@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Excel / Office lock & temp files
+~$*.xlsx
+~$*.xlsm
+~$*.xls
+*.tmp
+
+# Archives (strictly no zip files in repo)
+*.zip
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Private Google Apps Script batch tools & injection logs (do not publish)
+gs/
+*INJECTED_SCRIPTS_LOG.json
+
