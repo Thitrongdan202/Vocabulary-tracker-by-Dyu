@@ -1,14 +1,15 @@
 {
   "project": "Vocabulary Tracker for Everyone by Dyu (English Edition)",
   "repo_base_url": "https://raw.githubusercontent.com/Thitrongdan202/Vocabulary-tracker-by-Dyu/main",
-  "total_themes": 20,
-  "total_files": 80,
+  "total_themes": 25,
+  "total_files": 100,
   "groups": {
     "cats": "01-05 Chibi Cats",
     "dogs": "06-10 Cozy Japanese Dogs",
     "capybaras": "11-13 Chill Capybaras",
     "bears": "14-17 Panda & Bears",
-    "friends": "18-20 Bunny, Penguin & Seal"
+    "friends": "18-20 Bunny, Penguin & Seal",
+    "wild": "21-25 Red Panda, Sea Otter, Quokka, Fennec & Hamster"
   },
   "templates": [
     {
@@ -309,6 +310,81 @@
         "excel_universal_offline": "templates/excel_universal_offline/20_Milky_Pearl_Seal_UniversalOffline.xlsx",
         "google_sheets_edition": "templates/google_sheets_edition/20_Milky_Pearl_Seal_GoogleSheets.xlsx",
         "mobile_portrait_sheets": "templates/mobile_portrait_sheets/20_Milky_Pearl_Seal_MobilePortrait.xlsx"
+      }
+    },
+    {
+      "num": 21,
+      "group": "wild",
+      "file_stem": "21_Cinnamon_Maple_RedPanda",
+      "en_name": "Cinnamon Maple Red Panda",
+      "pet": "red panda",
+      "language": "Mandarin (HSK)",
+      "preview": "previews/21_Cinnamon_Maple_RedPanda_preview.png",
+      "editions": {
+        "pro_macro": "templates/pro_macro/21_Cinnamon_Maple_RedPanda_ProMacro.xlsm",
+        "excel_universal_offline": "templates/excel_universal_offline/21_Cinnamon_Maple_RedPanda_UniversalOffline.xlsx",
+        "google_sheets_edition": "templates/google_sheets_edition/21_Cinnamon_Maple_RedPanda_GoogleSheets.xlsx",
+        "mobile_portrait_sheets": "templates/mobile_portrait_sheets/21_Cinnamon_Maple_RedPanda_MobilePortrait.xlsx"
+      }
+    },
+    {
+      "num": 22,
+      "group": "wild",
+      "file_stem": "22_Mint_Shell_SeaOtter",
+      "en_name": "Mint Shell Sea Otter",
+      "pet": "sea otter",
+      "language": "Spanish",
+      "preview": "previews/22_Mint_Shell_SeaOtter_preview.png",
+      "editions": {
+        "pro_macro": "templates/pro_macro/22_Mint_Shell_SeaOtter_ProMacro.xlsm",
+        "excel_universal_offline": "templates/excel_universal_offline/22_Mint_Shell_SeaOtter_UniversalOffline.xlsx",
+        "google_sheets_edition": "templates/google_sheets_edition/22_Mint_Shell_SeaOtter_GoogleSheets.xlsx",
+        "mobile_portrait_sheets": "templates/mobile_portrait_sheets/22_Mint_Shell_SeaOtter_MobilePortrait.xlsx"
+      }
+    },
+    {
+      "num": 23,
+      "group": "wild",
+      "file_stem": "23_Butter_Daisy_Quokka",
+      "en_name": "Butter Daisy Quokka",
+      "pet": "quokka",
+      "language": "French",
+      "preview": "previews/23_Butter_Daisy_Quokka_preview.png",
+      "editions": {
+        "pro_macro": "templates/pro_macro/23_Butter_Daisy_Quokka_ProMacro.xlsm",
+        "excel_universal_offline": "templates/excel_universal_offline/23_Butter_Daisy_Quokka_UniversalOffline.xlsx",
+        "google_sheets_edition": "templates/google_sheets_edition/23_Butter_Daisy_Quokka_GoogleSheets.xlsx",
+        "mobile_portrait_sheets": "templates/mobile_portrait_sheets/23_Butter_Daisy_Quokka_MobilePortrait.xlsx"
+      }
+    },
+    {
+      "num": 24,
+      "group": "wild",
+      "file_stem": "24_Rose_Oasis_Fennec",
+      "en_name": "Rose Oasis Fennec",
+      "pet": "fennec fox",
+      "language": "Korean (TOPIK)",
+      "preview": "previews/24_Rose_Oasis_Fennec_preview.png",
+      "editions": {
+        "pro_macro": "templates/pro_macro/24_Rose_Oasis_Fennec_ProMacro.xlsm",
+        "excel_universal_offline": "templates/excel_universal_offline/24_Rose_Oasis_Fennec_UniversalOffline.xlsx",
+        "google_sheets_edition": "templates/google_sheets_edition/24_Rose_Oasis_Fennec_GoogleSheets.xlsx",
+        "mobile_portrait_sheets": "templates/mobile_portrait_sheets/24_Rose_Oasis_Fennec_MobilePortrait.xlsx"
+      }
+    },
+    {
+      "num": 25,
+      "group": "wild",
+      "file_stem": "25_Blueberry_Muffin_Hamster",
+      "en_name": "Blueberry Muffin Hamster",
+      "pet": "hamster",
+      "language": "Japanese (JLPT)",
+      "preview": "previews/25_Blueberry_Muffin_Hamster_preview.png",
+      "editions": {
+        "pro_macro": "templates/pro_macro/25_Blueberry_Muffin_Hamster_ProMacro.xlsm",
+        "excel_universal_offline": "templates/excel_universal_offline/25_Blueberry_Muffin_Hamster_UniversalOffline.xlsx",
+        "google_sheets_edition": "templates/google_sheets_edition/25_Blueberry_Muffin_Hamster_GoogleSheets.xlsx",
+        "mobile_portrait_sheets": "templates/mobile_portrait_sheets/25_Blueberry_Muffin_Hamster_MobilePortrait.xlsx"
       }
     }
   ]

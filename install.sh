@@ -29,7 +29,7 @@ done
 echo ""
 echo "  ================================================================"
 echo "    Vocabulary Tracker for Everyone by Dyu (English Edition)"
-echo "    20 Cozy Companions x 4 Editions (80 Templates)"
+echo "    25 Cozy Companions x 4 Editions (100 Templates)"
 echo "  ================================================================"
 echo ""
 
@@ -62,7 +62,7 @@ if [[ -z "$EDITION" ]]; then
     echo "    [2] Excel Pro Macro (.xlsm)           - Windows Excel macro animations"
     echo "    [3] Google Sheets Desktop (.xlsx)     - Ready to import into Google Drive"
     echo "    [4] Google Sheets Mobile (.xlsx)      - Single-column portrait layout"
-    echo "    [5] All 4 Editions (80 files)"
+    echo "    [5] All 4 Editions (100 files)"
     read -r -p "  Enter choice [1-5] (default 1): " pick
     case "${pick:-1}" in
       1) EDITION="excel_universal_offline" ;;
@@ -81,9 +81,9 @@ if [[ -z "$IDS" && -z "$GROUP" ]]; then
   else
     echo ""
     echo "  STEP 2 - Choose companions:"
-    echo "    [all] All 20 Themes"
-    echo "    [c] Cats (01-05) | [d] Dogs (06-10) | [p] Capybaras (11-13) | [b] Bears (14-17) | [f] Friends (18-20)"
-    echo "    Or comma-separated numbers (e.g. 1,6,11,15)"
+    echo "    [all] All 25 Themes"
+    echo "    [c] Cats (01-05) | [d] Dogs (06-10) | [p] Capybaras (11-13) | [b] Bears (14-17) | [f] Friends (18-20) | [w] Wildlife (21-25)"
+    echo "    Or comma-separated numbers (e.g. 1,6,11,21,25)"
     read -r -p "  Enter selection (default all): " pick_t
     case "${pick_t:-all}" in
       all|ALL) GROUP="all" ;;
@@ -92,6 +92,7 @@ if [[ -z "$IDS" && -z "$GROUP" ]]; then
       p|P|capybaras) GROUP="capybaras" ;;
       b|B|bears) GROUP="bears" ;;
       f|F|friends) GROUP="friends" ;;
+      w|W|wild) GROUP="wild" ;;
       *) IDS="$pick_t" ;;
     esac
   fi

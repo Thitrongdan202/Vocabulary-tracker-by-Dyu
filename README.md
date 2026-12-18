@@ -1,6 +1,6 @@
 # 🐾 Vocabulary Tracker for Everyone by Dyu (English Edition)
 
-A cozy, open-source **20-theme spreadsheet & Google Sheets vocabulary tracker** designed for daily **6–10 foreign language words**, interactive spaced-repetition review, flashcard self-testing, and an evolving companion mascot across **6 daily milestones (`0% → 10% → 35% → 60% → 80% → 100%`)**.
+A cozy, open-source **25-theme spreadsheet & Google Sheets vocabulary tracker** designed for daily **6–10 foreign language words**, interactive spaced-repetition review, flashcard self-testing, and an evolving companion mascot across **6 daily milestones (`0% → 10% → 35% → 60% → 80% → 100%`)**.
 
 > **Zero bloat, zero hidden clutter:** Every workbook uses **strictly 4 visible tabs** (`📖 Guide`, `Dashboard`, `📚 Vocab Bank`, `📊 Weekly & Monthly Stats`), clean `en_US` (`YYYY-MM-DD`) formatting, and pre-loaded sample decks across **7 languages** (Spanish, Japanese JLPT, French, Korean TOPIK, Mandarin HSK, German, Italian).
 
@@ -24,7 +24,7 @@ curl -fsSL https://raw.githubusercontent.com/Thitrongdan202/Vocabulary-tracker-b
 
 ---
 
-## 📦 4 Editions Included (80 Workbooks Total)
+## 📦 4 Editions Included (100 Workbooks Total)
 
 | Edition Folder | Format | Best For | Key Features |
 | :--- | :---: | :--- | :--- |
@@ -53,7 +53,7 @@ curl -fsSL https://raw.githubusercontent.com/Thitrongdan202/Vocabulary-tracker-b
 
 ## 🎨 About the Artwork & Easy Companion Customization
 
-* **AI-Generated Art Disclosure:** All 20 cozy chibi companion sprite sets (6 stages each) and pastel scenery banners were generated using AI tools and curated specifically for open-source community use.
+* **AI-Generated Art Disclosure:** All 25 cozy chibi companion sprite sets (6 stages each) and pastel scenery banners were created as supportive visual assets for open-source community use.
 * **Want to swap in your own cat, dog, OC, or stickers?** Every workbook supports a simple 3-step customization:
   1. Unhide the companion frame helper sheet (`_PetFrames` in Excel Offline or `_Assets` in Google Sheets).
   2. Replace the **6 square PNG images** in cells `B2:B7` corresponding to `0%`, `10%`, `35%`, `60%`, `80%`, and `100%`.
@@ -73,7 +73,7 @@ curl -fsSL https://raw.githubusercontent.com/Thitrongdan202/Vocabulary-tracker-b
 
 ---
 
-## 🐾 All 20 Cozy Companion Themes
+## 🐾 All 25 Cozy Companion Themes
 
 ### 🐱 Chibi Cats (`01`–`05`)
 | # | Theme | Sample Language | Signature Analytics Charts | Preview |
@@ -115,11 +115,20 @@ curl -fsSL https://raw.githubusercontent.com/Thitrongdan202/Vocabulary-tracker-b
 | **19** | **Starry Ice Penguin** | Korean (TOPIK) | Daily Donut + 5-Week Actual vs Target Combo + Topic Radar | ![19](previews/19_Starry_Ice_Penguin_preview.png) |
 | **20** | **Milky Pearl Seal** | Italian | Dual Donut (Daily & Monthly) + 5-Week 100% Mastery + 30-Day Growth Line | ![20](previews/20_Milky_Pearl_Seal_preview.png) |
 
+### 🍂 Cozy Wildlife Collection (`21`–`25`)
+| # | Theme | Sample Language | Signature Analytics Charts | Preview |
+| :-: | :--- | :---: | :--- | :---: |
+| **21** | **Cinnamon Maple Red Panda** | Mandarin (HSK 2–4) | Daily Donut + 30-Day Marker Line + Horizontal Topic Mastery Stacked Bar | ![21](previews/21_Cinnamon_Maple_RedPanda_preview.png) |
+| **22** | **Mint Shell Sea Otter** | Spanish (DELE A2–B2) | Daily Radial Gauge + Words vs Goal Clustered Column + Part-of-Speech Bar | ![22](previews/22_Mint_Shell_SeaOtter_preview.png) |
+| **23** | **Butter Daisy Quokka** | French (DELF A2–B2) | Daily Words vs KPI Combo + 100% Mastery Stacked Bar + Donut | ![23](previews/23_Butter_Daisy_Quokka_preview.png) |
+| **24** | **Rose Oasis Fennec** | Korean (TOPIK I–II) | 5-Part-of-Speech Radar + 5-Week Retention Line + Progress Ring | ![24](previews/24_Rose_Oasis_Fennec_preview.png) |
+| **25** | **Blueberry Muffin Hamster** | Japanese (JLPT N5–N3) | Daily Donut + 30-Day Stacked Area (Mastered vs Learning) + 7-Day Sparkline | ![25](previews/25_Blueberry_Muffin_Hamster_preview.png) |
+
 ---
 
 ## 🛠️ Rebuilding From Source (Optional)
 
-If you want to customize sample decks in [`scripts/vocab_data.py`](scripts/vocab_data.py) or theme colors and regenerate all 80 workbooks + previews (Windows + Python + Microsoft Excel required for `.xlsm`/COM enhancement):
+If you want to customize sample decks in [`scripts/vocab_data.py`](scripts/vocab_data.py) or theme colors and regenerate all 100 workbooks + previews (Windows + Python + Microsoft Excel required for `.xlsm`/COM enhancement):
 
 ```powershell
 pip install openpyxl xlsxwriter pillow pywin32
