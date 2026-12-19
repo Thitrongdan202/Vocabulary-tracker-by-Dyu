@@ -1,15 +1,16 @@
 {
   "project": "Vocabulary Tracker for Everyone by Dyu (English Edition)",
   "repo_base_url": "https://raw.githubusercontent.com/Thitrongdan202/Vocabulary-tracker-by-Dyu/main",
-  "total_themes": 25,
-  "total_files": 100,
+  "total_themes": 30,
+  "total_files": 120,
   "groups": {
     "cats": "01-05 Chibi Cats",
     "dogs": "06-10 Cozy Japanese Dogs",
     "capybaras": "11-13 Chill Capybaras",
     "bears": "14-17 Panda & Bears",
     "friends": "18-20 Bunny, Penguin & Seal",
-    "wild": "21-25 Red Panda, Sea Otter, Quokka, Fennec & Hamster"
+    "wild": "21-25 Red Panda, Sea Otter, Quokka, Fennec & Hamster",
+    "christmas": "26-30 Christmas Special Edition (Reindeer, Snowy Owl, Snow Bird, Squirrel & Hedgehog)"
   },
   "templates": [
     {
@@ -385,6 +386,81 @@
         "excel_universal_offline": "templates/excel_universal_offline/25_Blueberry_Muffin_Hamster_UniversalOffline.xlsx",
         "google_sheets_edition": "templates/google_sheets_edition/25_Blueberry_Muffin_Hamster_GoogleSheets.xlsx",
         "mobile_portrait_sheets": "templates/mobile_portrait_sheets/25_Blueberry_Muffin_Hamster_MobilePortrait.xlsx"
+      }
+    },
+    {
+      "num": 26,
+      "group": "christmas",
+      "file_stem": "26_Ginger_Bell_Reindeer",
+      "en_name": "Ginger Bell Reindeer",
+      "pet": "reindeer",
+      "language": "German",
+      "preview": "previews/26_Ginger_Bell_Reindeer_preview.png",
+      "editions": {
+        "pro_macro": "templates/pro_macro/26_Ginger_Bell_Reindeer_ProMacro.xlsm",
+        "excel_universal_offline": "templates/excel_universal_offline/26_Ginger_Bell_Reindeer_UniversalOffline.xlsx",
+        "google_sheets_edition": "templates/google_sheets_edition/26_Ginger_Bell_Reindeer_GoogleSheets.xlsx",
+        "mobile_portrait_sheets": "templates/mobile_portrait_sheets/26_Ginger_Bell_Reindeer_MobilePortrait.xlsx"
+      }
+    },
+    {
+      "num": 27,
+      "group": "christmas",
+      "file_stem": "27_Silent_Night_SnowyOwl",
+      "en_name": "Silent Night Snowy Owl",
+      "pet": "snowy owl",
+      "language": "French",
+      "preview": "previews/27_Silent_Night_SnowyOwl_preview.png",
+      "editions": {
+        "pro_macro": "templates/pro_macro/27_Silent_Night_SnowyOwl_ProMacro.xlsm",
+        "excel_universal_offline": "templates/excel_universal_offline/27_Silent_Night_SnowyOwl_UniversalOffline.xlsx",
+        "google_sheets_edition": "templates/google_sheets_edition/27_Silent_Night_SnowyOwl_GoogleSheets.xlsx",
+        "mobile_portrait_sheets": "templates/mobile_portrait_sheets/27_Silent_Night_SnowyOwl_MobilePortrait.xlsx"
+      }
+    },
+    {
+      "num": 28,
+      "group": "christmas",
+      "file_stem": "28_Holly_Berry_SnowBird",
+      "en_name": "Holly Berry Snow Bird",
+      "pet": "snow bird",
+      "language": "Japanese (JLPT)",
+      "preview": "previews/28_Holly_Berry_SnowBird_preview.png",
+      "editions": {
+        "pro_macro": "templates/pro_macro/28_Holly_Berry_SnowBird_ProMacro.xlsm",
+        "excel_universal_offline": "templates/excel_universal_offline/28_Holly_Berry_SnowBird_UniversalOffline.xlsx",
+        "google_sheets_edition": "templates/google_sheets_edition/28_Holly_Berry_SnowBird_GoogleSheets.xlsx",
+        "mobile_portrait_sheets": "templates/mobile_portrait_sheets/28_Holly_Berry_SnowBird_MobilePortrait.xlsx"
+      }
+    },
+    {
+      "num": 29,
+      "group": "christmas",
+      "file_stem": "29_Cookie_Cabin_Squirrel",
+      "en_name": "Cookie Cabin Squirrel",
+      "pet": "squirrel",
+      "language": "Spanish",
+      "preview": "previews/29_Cookie_Cabin_Squirrel_preview.png",
+      "editions": {
+        "pro_macro": "templates/pro_macro/29_Cookie_Cabin_Squirrel_ProMacro.xlsm",
+        "excel_universal_offline": "templates/excel_universal_offline/29_Cookie_Cabin_Squirrel_UniversalOffline.xlsx",
+        "google_sheets_edition": "templates/google_sheets_edition/29_Cookie_Cabin_Squirrel_GoogleSheets.xlsx",
+        "mobile_portrait_sheets": "templates/mobile_portrait_sheets/29_Cookie_Cabin_Squirrel_MobilePortrait.xlsx"
+      }
+    },
+    {
+      "num": 30,
+      "group": "christmas",
+      "file_stem": "30_Velvet_Mitten_Hedgehog",
+      "en_name": "Velvet Mitten Hedgehog",
+      "pet": "hedgehog",
+      "language": "Korean (TOPIK)",
+      "preview": "previews/30_Velvet_Mitten_Hedgehog_preview.png",
+      "editions": {
+        "pro_macro": "templates/pro_macro/30_Velvet_Mitten_Hedgehog_ProMacro.xlsm",
+        "excel_universal_offline": "templates/excel_universal_offline/30_Velvet_Mitten_Hedgehog_UniversalOffline.xlsx",
+        "google_sheets_edition": "templates/google_sheets_edition/30_Velvet_Mitten_Hedgehog_GoogleSheets.xlsx",
+        "mobile_portrait_sheets": "templates/mobile_portrait_sheets/30_Velvet_Mitten_Hedgehog_MobilePortrait.xlsx"
       }
     }
   ]

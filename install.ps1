@@ -2,7 +2,7 @@
 param(
     [ValidateSet("", "pro_macro", "excel_universal_offline", "google_sheets_edition", "mobile_portrait_sheets", "all")]
     [string]$Edition = "",
-    [ValidateSet("", "cats", "dogs", "capybaras", "bears", "friends", "wild", "all")]
+    [ValidateSet("", "cats", "dogs", "capybaras", "bears", "friends", "wild", "christmas", "all")]
     [string]$Group = "",
     [string]$Ids = "",
     [switch]$All,
@@ -22,7 +22,7 @@ function Write-Banner {
     Write-Host ""
     Write-Host "  ================================================================" -ForegroundColor Magenta
     Write-Host "    Vocabulary Tracker for Everyone by Dyu (English Edition)" -ForegroundColor White
-    Write-Host "    25 Cozy Companions x 4 Editions (100 Templates)" -ForegroundColor Cyan
+    Write-Host "    30 Cozy Companions x 4 Editions (120 Templates)" -ForegroundColor Cyan
     Write-Host "  ================================================================" -ForegroundColor Magenta
     Write-Host ""
 }
@@ -93,7 +93,7 @@ if ([string]::IsNullOrWhiteSpace($Edition)) {
         Write-Host "    [2] Excel Universal Offline (.xlsx)   - Works cleanly on Excel 2016-365, zero macros"
         Write-Host "    [3] Google Sheets Desktop (.xlsx)     - Ready to import into Google Drive"
         Write-Host "    [4] Google Sheets Mobile (.xlsx)      - Single-column portrait layout for phones"
-        Write-Host "    [5] All 4 Editions (100 files)"
+        Write-Host "    [5] All 4 Editions (120 files)"
         Write-Host ""
         $pick = (Read-Host "  Enter choice [1-5] (default 1)").Trim()
         switch ($pick) {
@@ -119,7 +119,7 @@ $selectedIds = @()
 if ($All) {
     $selectedIds = $manifest.templates | ForEach-Object { [int]$_.num }
 } elseif (-not [string]::IsNullOrWhiteSpace($Ids)) {
-    $selectedIds = $Ids -split "," | ForEach-Object { [int]$_.Trim() } | Where-Object { $_ -ge 1 -and $_ -le 25 }
+    $selectedIds = $Ids -split "," | ForEach-Object { [int]$_.Trim() } | Where-Object { $_ -ge 1 -and $_ -le 30 }
 } elseif (-not [string]::IsNullOrWhiteSpace($Group)) {
     if ($Group -eq "all") {
         $selectedIds = $manifest.templates | ForEach-Object { [int]$_.num }
@@ -129,11 +129,12 @@ if ($All) {
 } else {
     Write-Host ""
     Write-Host "  STEP 2 - Choose companions to download:" -ForegroundColor Yellow
-    Write-Host "    [All] All 25 Themes"
+    Write-Host "    [All] All 30 Themes"
+    Write-Host "    [X]   Christmas Special (26-30) | [W] Red Panda / Otter / Quokka / Fennec / Hamster (21-25)"
     Write-Host "    [C]   Cats (01-05)              | [D] Japanese Dogs (06-10)"
     Write-Host "    [P]   Capybaras (11-13)         | [B] Bears (14-17)"
-    Write-Host "    [F]   Bunny / Penguin / Seal (18-20) | [W] Red Panda / Otter / Quokka / Fennec / Hamster (21-25)"
-    Write-Host "    Or enter specific numbers separated by commas (e.g. 1, 6, 11, 21, 25)"
+    Write-Host "    [F]   Bunny / Penguin / Seal (18-20)"
+    Write-Host "    Or enter specific numbers separated by commas (e.g. 1, 6, 11, 26, 30)"
     Write-Host ""
     $pickT = (Read-Host "  Enter selection (default All)").Trim()
     switch ($pickT.ToLowerInvariant()) {
@@ -151,8 +152,12 @@ if ($All) {
         "friends" { $selectedIds = 18..20 }
         "w"   { $selectedIds = 21..25 }
         "wild" { $selectedIds = 21..25 }
+        "x"   { $selectedIds = 26..30 }
+        "xmas" { $selectedIds = 26..30 }
+        "noel" { $selectedIds = 26..30 }
+        "christmas" { $selectedIds = 26..30 }
         default {
-            $selectedIds = $pickT -split "," | ForEach-Object { [int]$_.Trim() } | Where-Object { $_ -ge 1 -and $_ -le 25 }
+            $selectedIds = $pickT -split "," | ForEach-Object { [int]$_.Trim() } | Where-Object { $_ -ge 1 -and $_ -le 30 }
         }
     }
 }
